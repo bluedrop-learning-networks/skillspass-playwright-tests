@@ -1,0 +1,27 @@
+{
+  "name": "skillspass-playwright-tests",
+  "version": "1.0.0",
+  "description": "E2E tests for SkillsPass/DreamBuilder application",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:registration": "playwright test dreambuilder-registration",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "testing",
+    "skillspass",
+    "dreambuilder"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2"
+  }
+}
